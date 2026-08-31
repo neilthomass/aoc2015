@@ -1,0 +1,8 @@
+CompileFlags:
+  Compiler: /usr/bin/clang++
+  Add:
+    - -std=c++23
+    - -I/Users/neilthomas/from-scratch/aoc2015/compat
+    - -I/Users/neilthomas/from-scratch/aoc2015
+    - -I/opt/homebrew/opt/openssl@3/include
+    - -DAOC_ROOT="/Users/neilthomas/from-scratch/aoc2015"

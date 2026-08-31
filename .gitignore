@@ -1,0 +1,9 @@
+build/
+aoc.h.gch
+a.out
+*.dSYM/
+.DS_Store
+
+# Puzzle inputs are per-user and Advent of Code asks that they not be
+# republished.
+inputs/*.txt

@@ -1,0 +1,8 @@
+# Puzzle code, not production code. Keep the checks that catch real bugs and
+# drop the style families that would flag every line of ordinary AoC solving.
+Checks: >
+  -*,
+  bugprone-*,
+  performance-*,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-narrowing-conversions
